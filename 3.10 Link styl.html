@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Styls</title>
+    <style>
+        a {
+            text-decoration: none;
+        }
+
+        /* การเปลียนสีให้กับลิ้งที่ยังไม่ถูก Click */
+        a:link {
+            color: red;
+        }
+
+        /* การเปลียนสีให้กับลิ้งที่ยังถูก Click แล้ว*/
+        a:visited {
+            color: black;
+        }
+
+        /* เมื่อเอาเม้าไปที่ลิ้งแล้วเราอยากให้เป็นยังไง ก่อน Click*/
+        a:hover {
+            text-decoration: underline;
+            background-color: yellow;
+            color: blue;
+        }
+
+        /* เมื่อเอาเม้าไปที่ลิ้งแล้วเราอยากให้เป็นยังไง หลัง Click*/
+        a:active {
+            background-color: green;
+        }
+        li{
+            display: inline;
+            margin-left: 2cm;
+        }
+        li a{
+            padding-right: 20px;
+        }
+        .Box{
+            width: 30%;
+            box-sizing: border-box; /* ให้คำนวณตามขนาดจริง */
+            display: inline-block;
+            background-color: rgb(222, 222, 222);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <a href="https://www.youtube.com/watch?v=HcInSUzhaUc&list=PLltVQYLz1BMDLxLEWmPuTUGLpG1g_yCEK&index=2"
+        target="_blank">Home</a>
+    <a
+        href="https://www.istockphoto.com/th/%E0%B9%80%E0%B8%A7%E0%B8%84%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C/%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B9%89%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B9%80%E0%B8%A1%E0%B8%86%E0%B8%9D%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8-gm1162566003-318932363">IStock</a>
+    <a href="https://nakorncode.com/cheatsheets/vscode/">สูตรโกง Code</a>
+    <a
+        href="https://pixabay.com/th/illustrations/%E0%B8%9D%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%A7-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%88%E0%B8%87-%E0%B9%84%E0%B8%A1%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%82-9529581/">Pixabay</a> -->
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Page</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <hr>
+    <div class="Box">
+        <h1>title 1</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati dolores nostrum culpa expedita, labore at dignissimos ab necessitatibus quas deserunt ullam doloribus voluptatem voluptatum, error est dolorum dolore, maiores tenetur!</p>
+    </div>
+    <div class="Box">
+        <h1>title 2</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati dolores nostrum culpa expedita, labore at dignissimos ab necessitatibus quas deserunt ullam doloribus voluptatem voluptatum, error est dolorum dolore, maiores tenetur!</p>
+    </div>
+    <div class="Box">
+        <h1>title 3</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati dolores nostrum culpa expedita, labore at dignissimos ab necessitatibus quas deserunt ullam doloribus voluptatem voluptatum, error est dolorum dolore, maiores tenetur!</p>
+    </div>
+
+    
+</body>
+
+</html>

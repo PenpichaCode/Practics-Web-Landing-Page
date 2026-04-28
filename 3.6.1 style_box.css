@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Chonburi&family=Noto+Sans+Thai:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*การกำหนดเส้นขอบ*/
+h1,h2{
+    font-family: "Prompt", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: rgb(0, 65, 216);
+}
+.b{
+    font-family: "Prompt", sans-serif;
+    background-color: lightblue;
+    text-align: center;
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+.box-a{
+    width: 200px;
+    height: 200px;
+    background-color: #ed6464;
+    /* border: solid; */
+    /* border-style: solid; */
+    border-style: double;
+    /* border-width: 20px; */
+    border-radius: 50px;
+}
+.box-b{
+    width: 200px;
+    height: 200px;
+    background-color: #64c2ed;
+    border: dotted 10px rgb(255, 255, 255);
+    /* border-style: dotted; */
+    border-radius: 50px;
+}
+.box-c{
+    width: 200px;
+    height: 200px;
+    background-color: #64ed8b;
+    border: dashed;
+    /* border-style: dashed; */
+    border-radius: 50px;
+}
+/*การกำหนดความโค้ง*/
+.box-d{
+    width: 200px;
+    height: 200px;
+    background-color: #b264ed;
+    border-radius: 50px;
+}
+/*การกำหนดทิศทางของเส้นขอบ*/
+.box-e{
+    width: 200px;
+    height: 200px;
+    background-color: #e6ed64;
+    border-top-style: solid;
+    border-right-style: dotted;
+    border-bottom-right-radius: 100px;
+    /* border-top-width: 5px;     */
+}
+/*การกำหนดสีของเส้นขอบ*/
+.box-f{
+    width: 200px;
+    height: 200px;
+    background-color: #ed64b2;
+    border-style: solid;
+    border-color: rgb(76, 0, 255);
+    border-top-left-radius: 100px;   
+}
+.box-h{
+    width: 200px;
+    height: 200px;
+    background-color: #ffffff;
+    border-style: solid;
+    border-top-color: #ff0000;
+    border-bottom-color: yellow;
+    border-bottom-left-radius: 100px;
+}
+/*การกำหนดขนาดของเส้นขอบ*/
+.box-i{
+    width: 200px;
+    height: 200px;
+    background-color: #ff0051;
+    border-style: solid;
+    /* border-width: 20px; */
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-left-width: 0px;
+    border-bottom-width: 0px;
+    border-bottom-right-radius: 50px;
+}
+.box-j{
+    width: 200px;
+    height: 200px;
+    background-color: #340101;
+    
+}
+ .box-k{
+    width: 200px;
+    height: 200px;
+    background-color: #ff66ed;
+    border-top-right-radius: 2cm;
+    border-bottom-right-radius: 2cm;
+}
+.box-l{
+    width: 200px;
+    height: 200px;
+    background-color: #ffc5e6;
+    border-radius: 10px 20px 30px 90px;
+    /* กำหนดแบบ 4 ทิศทาง บนซ้าย บนขวา ล่างขวา ล่างซ้าย   */   
+}
+.box-m{
+    width: 200px;
+    height: 200px;
+    background-color: #41182f;
+    border-radius: 30px 5px 90px ;
+    /* กำหนดแบบ 3 ทิศทาง บนซ้าย(บนขวา-ล่างซ้าย)ล่างขวา   */   
+}
+.box-n{
+    width: 200px;
+    height: 200px;
+    background-color: #051f42;
+    border-radius: 20px 90px;
+    /* กำหนดแบบ 2 ทิศทาง (บนซ้าย-ล่างขวา) (บนขวา-ล่างซ้าย)   */   
+}
+/*  
+.box-o{
+    width: 200px;
+    height: 200px;
+    background-color: #ed64b2;
+    
+}
+.box-p{
+    width: 200px;
+    height: 200px;
+    background-color: #ed64b2;
+}*/

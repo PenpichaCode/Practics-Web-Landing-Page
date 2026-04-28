@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+#p1,#p2{
+    text-decoration: underline;
+    color: #b50036;
+    font-family: "Prompt", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+}
+#submitBtn{
+    background-color: #ffb8cd;
+}
+.a{
+    background: #ebebeb;
+    font-family: "Prompt", sans-serif;
+    font-weight: 300;
+    /* การจัดข้อความ */
+    text-align: center; /*justify ความกว้างจะเท่ากัน */
+    width: 15cm;
+    height: 5cm;
+}
+.b{
+    background: #e3cccc;
+    /* การกำหนดขนาดกล่อง div */
+    width: 15cm;
+    height: 5cm;
+    /* กำหนดค่าสูงสุดต่ำสุด ไม่ให้เกินกว่าที่เราตั้งเอาไว้ */
+    /* max-width: 20cm;
+    min-width: 1cm;
+    max-height: 20cm;
+    min-height: 5cm; */
+    font-family: "Prompt", sans-serif;
+    font-weight: 300;
+}
+
+a{
+    text-decoration: none;
+}
+img{
+    width: 15cm;
+    height: 10cm;
+    border-radius: 20px;
+}
+button{
+    width: 3cm;
+    height: 1cm;
+}
+/*การกำหนด border ตรงๆ*/
+/* .box-1{
+    width: 100px;
+    height: 100px;
+    background-color: #b50036;
+    border: solid 5px rgb(237, 125, 125);   
+}
+.box-2{
+    width: 100px;
+    height: 100px;
+    background-color: #ff97b6;
+    border: dotted 5px rgb(119, 119, 164);
+}
+.box-3{
+    width: 100px;
+    height: 100px;
+    background-color: #fec6d7;
+    border: dashed 5px rgb(138, 154, 138);
+}
+.box-4{
+    width: 100px;
+    height: 100px;
+    background-color: #fbe0e8;
+    border: solid 5px rgb(200, 200, 200);
+    border-radius: 20px;
+} */
+
+/*การใช้ border styls*/
+/* .box-1{
+    width: 100px;
+    height: 100px;
+    background-color: #b50036;
+    border-style: solid;
+}
+.box-2{
+    width: 100px;
+    height: 100px;
+    background-color: #ff97b6;
+    border-style: double;
+}
+.box-3{
+    width: 100px;
+    height: 100px;
+    background-color: #fec6d7;
+    border-style: dotted;
+}
+.box-4{
+    width: 100px;
+    height: 100px;
+    background-color: #fbe0e8;
+    border-style: dashed;
+    border-radius: 20px;
+} */
+/* ย้ายไปทำอีกไฟล์ น่าจะเยอะ */
